@@ -1,29 +1,31 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/header-light.svg"><img src="assets/profile/header-light.svg" alt="Arthur — software engineer" width="600"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/header-light.svg"><img src="assets/ui/header-light.svg" alt="Arthur — software engineer" width="600"></picture>
 
 Software engineer with commercial development experience. Building modern software across desktop and web, with a passion for Linux, artificial intelligence and open-source development.
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/stack-light.svg"><img src="assets/profile/stack-light.svg" alt="Toolkit: Python, JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/focus-light.svg"><img src="assets/sections/focus-light.svg" alt="Interests" width="200"></picture><br>
-Artificial Intelligence<br>
-Linux<br>
-Open Source<br>
-Game Development<br>
-Software Engineering<br clear="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-light.svg"><img src="assets/ui/toolkit-light.svg" alt="Toolkit: Python, JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
 
-<br>
+💻&nbsp; Building software and games<br>
+🤖&nbsp; Passionate about artificial intelligence<br>
+🐧&nbsp; Linux enthusiast<br>
+🌐&nbsp; Open-source enthusiast<br>
+🔐&nbsp; Interested in cyber security<br>
+📚&nbsp; Always learning and experimenting
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/projects-light.svg"><img src="assets/sections/projects-light.svg" alt="Projects" width="200"></picture>
+<br clear="left">
 
-- Nova - A desktop environment for Hyprland. <!-- [Nova](https://github.com/arthur-devv/nova) -->
-- Retro - A controller-friendly game library. <!-- [Retro](https://github.com/arthur-devv/retro) -->
-- Orbit - A personal productivity and life management platform. <!-- [Orbit](https://github.com/arthur-devv/orbit) -->
-- WebDeck - A Steam-inspired website launcher. <!-- [WebDeck](https://github.com/arthur-devv/webdeck) -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-projects-light.svg"><img src="assets/ui/label-projects-light.svg" alt="Projects" width="200"></picture>
+
+- **Nova** - A desktop environment for Hyprland. <!-- **[Nova](https://github.com/arthur-devv/nova)** -->
+- **Retro** - A controller-friendly game library. <!-- **[Retro](https://github.com/arthur-devv/retro)** -->
+- **Orbit** - A personal productivity and life management platform. <!-- **[Orbit](https://github.com/arthur-devv/orbit)** -->
+- **WebDeck** - A Steam-inspired website launcher. <!-- **[WebDeck](https://github.com/arthur-devv/webdeck)** -->
 
 <sub>Source code for these projects is currently private.</sub>
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/contact-light.svg"><img src="assets/sections/contact-light.svg" alt="Contact" width="200"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-contact-light.svg"><img src="assets/ui/label-contact-light.svg" alt="Contact" width="200"></picture>
 
 [arthur.offical.business@gmail.com](mailto:arthur.offical.business@gmail.com)
