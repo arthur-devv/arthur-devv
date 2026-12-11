@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/header-light.svg"><img src="assets/profile/header-light.svg" alt="Arthur — software engineer" width="600"></picture>
 
-Software engineer based in London with commercial development experience. Building modern software across desktop and web, with a passion for Linux, artificial intelligence and open-source development.
+Software engineer with commercial development experience. Building modern software across desktop and web, with a passion for Linux, artificial intelligence and open-source development.
 
 <br>
 
