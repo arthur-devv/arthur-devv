@@ -40,16 +40,6 @@ A Steam-inspired website launcher.<br clear="left">
 
 <br>
 
-### Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rho-nine-61.vercel.app/api?username=arthur-devv&include_all_commits=true&count_private=true&hide=stars,prs,issues&hide_rank=true&hide_title=true&hide_border=true&show_icons=true&bg_color=00000000&card_width=320&disable_animations=true&text_color=e6edf3&icon_color=848d97&title_color=e6edf3">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rho-nine-61.vercel.app/api?username=arthur-devv&include_all_commits=true&count_private=true&hide=stars,prs,issues&hide_rank=true&hide_title=true&hide_border=true&show_icons=true&bg_color=00000000&card_width=320&disable_animations=true&text_color=1f2328&icon_color=59636e&title_color=1f2328">
-  <img src="https://github-readme-stats-rho-nine-61.vercel.app/api?username=arthur-devv&include_all_commits=true&count_private=true&hide=stars,prs,issues&hide_rank=true&hide_title=true&hide_border=true&show_icons=true&bg_color=00000000&card_width=320&disable_animations=true&text_color=1f2328&icon_color=59636e&title_color=1f2328" alt="GitHub activity">
-</picture>
-
-<br>
-
 ### Contact
 
 [arthur.offical.business@gmail.com](mailto:arthur.offical.business@gmail.com)
