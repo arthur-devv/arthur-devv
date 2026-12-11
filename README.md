@@ -4,9 +4,12 @@ Software engineer with commercial development experience. Building modern softwa
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/toolkit-light.svg"><img src="assets/sections/toolkit-light.svg" alt="Toolkit" width="200"></picture>
-
-<img src="assets/profile/skills.svg" alt="Python, JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake" width="321">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/toolkit-column-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/toolkit-column-light.svg"><img src="assets/profile/toolkit-column-light.svg" alt="Toolkit: Python, JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/interests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/interests-light.svg"><img src="assets/sections/interests-light.svg" alt="Interests" width="200"></picture><br>
+Artificial Intelligence<br>
+Linux<br>
+Open Source<br>
+Game Development<br>
+Software Engineering<br clear="left">
 
 <br>
 
