@@ -19,10 +19,8 @@ Software engineer with commercial development experience. Building modern softwa
 
 - **[Nova](https://github.com/arthur-devv/nova)** - A desktop environment for Hyprland. [Read the public beta notes](https://github.com/arthur-devv/nova/releases/tag/v1.0.0-beta.1)
 - **[Retro](https://github.com/arthur-devv/retro)** - A controller-friendly game library and emulator frontend for Linux. [Download the public beta](https://github.com/arthur-devv/retro/releases/tag/v0.1.0)
-- **Orbit** - A personal productivity and life management platform. <!-- **[Orbit](https://github.com/arthur-devv/orbit)** -->
+- **[Orbit](https://github.com/arthur-devv/orbit)** - A local-first productivity and life management platform for Linux. [Download Orbit](https://github.com/arthur-devv/orbit/releases/tag/v0.1.0)
 - **[WebDeck](https://github.com/arthur-devv/webdeck)** - A Steam-inspired web app for organising your favourite websites. [Open WebDeck](https://arthur-devv.github.io/webdeck/)
-
-<sub>Orbit is currently private.</sub>
 
 <br>
 
