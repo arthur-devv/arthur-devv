@@ -18,11 +18,11 @@ Software engineer with commercial development experience. Building modern softwa
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-projects-light.svg"><img src="assets/ui/label-projects-light.svg" alt="Projects" width="200"></picture>
 
 - **Nova** - A desktop environment for Hyprland. <!-- **[Nova](https://github.com/arthur-devv/nova)** -->
-- **Retro** - A controller-friendly game library. <!-- **[Retro](https://github.com/arthur-devv/retro)** -->
+- **[Retro](https://github.com/arthur-devv/retro)** - A controller-friendly game library and emulator frontend for Linux. [Download the public beta](https://github.com/arthur-devv/retro/releases/tag/v0.1.0)
 - **Orbit** - A personal productivity and life management platform. <!-- **[Orbit](https://github.com/arthur-devv/orbit)** -->
 - **WebDeck** - A Steam-inspired website launcher. <!-- **[WebDeck](https://github.com/arthur-devv/webdeck)** -->
 
-<sub>Source code for these projects is currently private.</sub>
+<sub>Nova, Orbit and WebDeck are currently private.</sub>
 
 <br>
 
