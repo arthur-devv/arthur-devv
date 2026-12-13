@@ -2,6 +2,8 @@
 
 Software engineer with commercial development experience. Building modern software across desktop and web, with a passion for Linux, artificial intelligence and open-source development.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/stars-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats/stars-light.svg"><img src="assets/stats/stars-light.svg" alt="Total stars across public repositories" width="200"></picture>
+
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-light.svg"><img src="assets/ui/toolkit-light.svg" alt="Toolkit: Python, JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
