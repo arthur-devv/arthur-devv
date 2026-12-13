@@ -1,8 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/header-light.svg"><img src="assets/ui/header-light.svg" alt="Arthur — software engineer" width="600"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats/header-light.svg"><img src="assets/stats/header-light.svg" alt="Arthur — software engineer, total stars on GitHub" width="600"></picture>
 
 Software engineer with commercial development experience. Building modern software across desktop and web, with a passion for Linux, artificial intelligence and open-source development.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/stars-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats/stars-light.svg"><img src="assets/stats/stars-light.svg" alt="Total stars across public repositories" width="200"></picture>
 
 <br>
 

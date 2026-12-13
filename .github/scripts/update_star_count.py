@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Render the profile's total-stars line as dark and light SVGs.
+"""Render the profile header with its total-stars count, dark and light.
 
 Sums stargazers across every public, non-fork repository owned by the user
-and draws the result with JetBrains Mono outlines (stored in
-star-glyphs.json) so it matches the other outlined-text assets in the README.
+and draws it after the SOFTWARE ENGINEER subtitle of assets/ui/header-*.svg
+using JetBrains Mono outlines (stored in star-glyphs.json), writing the
+result to assets/stats/header-*.svg.
 Uses only the standard library. Exits non-zero, leaving the SVGs untouched,
 if the GitHub API cannot be read.
 """
@@ -23,11 +24,12 @@ THEMES = {
     "dark": {"accent": "#b4a0e0", "fg": "#e6edf3", "muted": "#9198a1"},
     "light": {"accent": "#6f58b8", "fg": "#1f2328", "muted": "#59636e"},
 }
-SIZE = 14  # px, same as the section labels
-BASELINE = 16.2
-COUNT_SPACING = 0.6  # extra px between digits
-LABEL_SPACING = 2.2  # same tracking as the section labels
-WIDTH, HEIGHT = 200, 22
+SIZE = 17  # px, same as the SOFTWARE ENGINEER subtitle
+BASELINE = 156.17  # subtitle baseline in the header
+SUBTITLE_END = 236.17  # right edge of the SOFTWARE ENGINEER outline
+GAP = 15  # space either side of the divider, as between square and subtitle
+SPACING = 2.6  # subtitle tracking
+TEMPLATE_DIR = ROOT / "assets" / "ui"
 
 
 def total_stars(user: str) -> int:
@@ -52,10 +54,10 @@ def total_stars(user: str) -> int:
     return total
 
 
-def text_path(text: str, font: str, x: float, fill: str, spacing: float) -> tuple[str, float]:
+def text_path(text: str, font: str, x: float, fill: str) -> tuple[str, float]:
     data = GLYPHS[font]
     scale = SIZE / data["upm"]
-    advance = data["advance"] * scale + spacing
+    advance = data["advance"] * scale + SPACING
     parts = []
     for ch in text:
         d = data["glyphs"][ch]
@@ -64,7 +66,7 @@ def text_path(text: str, font: str, x: float, fill: str, spacing: float) -> tupl
                 f'<path transform="translate({x:.2f} {BASELINE}) scale({scale:g} -{scale:g})" d="{d}"/>'
             )
         x += advance
-    return f'<g fill="{fill}">{"".join(parts)}</g>', x - spacing
+    return f'<g fill="{fill}">{"".join(parts)}</g>', x - SPACING
 
 
 def star(cx: float, cy: float, r_out: float, r_in: float) -> str:
@@ -76,27 +78,30 @@ def star(cx: float, cy: float, r_out: float, r_in: float) -> str:
     return " ".join(pts)
 
 
-def render(count: int, theme: dict) -> str:
-    label = f"{count:,}"
-    count_svg, x = text_path(label, "bold", 17.6, theme["fg"], COUNT_SPACING)
-    label_svg, _ = text_path("TOTAL STARS", "medium", x + 8.4, theme["muted"], LABEL_SPACING)
-    title = f"{label} total stars"
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" '
-        f'viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="{title}">'
-        f"<title>{title}</title>"
-        f'<polygon points="{star(5.5, 11.4, 5.6, 2.45)}" fill="{theme["accent"]}" stroke="{theme["accent"]}" '
-        f'stroke-width="0.8" stroke-linejoin="round"/>'
-        f"{count_svg}{label_svg}</svg>\n"
+def render(count: int, name: str, theme: dict) -> str:
+    """Append divider, star and count to the static header SVG."""
+    template = (TEMPLATE_DIR / f"header-{name}.svg").read_text()
+    divider_x = SUBTITLE_END + GAP
+    star_cx = divider_x + GAP + 6.2
+    count_svg, x = text_path(f"{count:,}", "bold", star_cx + 6.2 + 12, theme["fg"])
+    label_svg, _ = text_path("TOTAL STARS", "medium", x + 12.8, theme["muted"])
+    extra = (
+        f'<title>Arthur, software engineer, {count:,} total stars</title>'
+        f'<rect x="{divider_x:.2f}" y="142.5" width="1" height="15" fill="{theme["muted"]}" opacity="0.45"/>'
+        f'<polygon points="{star(star_cx, 150.4, 6.4, 2.8)}" fill="{theme["accent"]}" '
+        f'stroke="{theme["accent"]}" stroke-width="0.9" stroke-linejoin="round"/>'
+        f"{count_svg}{label_svg}\n"
     )
+    head, tail = template.rsplit("</svg>", 1)
+    return head + extra + "</svg>" + tail
 
 
 def main() -> int:
     count = total_stars(USER)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for name, theme in THEMES.items():
-        path = OUT_DIR / f"stars-{name}.svg"
-        svg = render(count, theme)
+        path = OUT_DIR / f"header-{name}.svg"
+        svg = render(count, name, theme)
         if not path.exists() or path.read_text() != svg:
             path.write_text(svg)
     print(f"{USER}: {count} stars across owned public non-fork repositories")
