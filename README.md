@@ -2,29 +2,19 @@
 
 Open-source creator and maintainer with commercial software development experience. I build modern software across desktop and web, with a passion for Linux and artificial intelligence, and I'm committed to developing my programming and computer science skills.
 
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v4-light.svg"><img src="assets/ui/toolkit-v4-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: JavaScript, Linux, Arch Linux, Git. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v5-light.svg"><img src="assets/ui/toolkit-v5-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: JavaScript, Linux, Arch Linux, Git. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture><br>
 🌐&nbsp; **Production:** Using modern AI tools to build, maintain and improve useful open-source software<br>
 📚&nbsp; **Learning:** Personally implementing software to develop independent engineering ability<br>
 💻&nbsp; Building software and games<br>
 🤖&nbsp; Passionate about artificial intelligence<br>
 🐧&nbsp; Linux enthusiast<br>
-🔐&nbsp; Interested in cyber security
+🔐&nbsp; Interested in cyber security<br clear="left">
 
-<br clear="left">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture>
-
-Projects I program personally to develop my problem-solving and computer science fundamentals. AI is used for tutoring and feedback, not implementation.
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture><br>
+Projects I program personally to develop my problem-solving and computer science fundamentals. AI is used for tutoring and feedback, not implementation.<br>
 **Status: Pending**
 
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-products-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-products-light.svg"><img src="assets/ui/label-products-light.svg" alt="Open-Source Products" width="240"></picture>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-products-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-products-light.svg"><img src="assets/ui/label-products-light.svg" alt="Open-Source Products" width="240"></picture><br>
 Projects conceived, directed and maintained by me, with implementation generated entirely using AI coding tools.
 
 - **[Nova](https://github.com/arthur-devv/nova)** - A desktop environment for Hyprland. [Download Nova](https://github.com/arthur-devv/nova/releases/latest)
@@ -32,8 +22,5 @@ Projects conceived, directed and maintained by me, with implementation generated
 - **[Orbit](https://github.com/arthur-devv/orbit)** - A local-first productivity and life management platform for Linux. [Download Orbit](https://github.com/arthur-devv/orbit/releases/latest)
 - **[WebDeck](https://github.com/arthur-devv/webdeck)** - A Steam-inspired web app for organising your favourite websites. [Open WebDeck](https://arthur-devv.github.io/webdeck/)
 
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-contact-light.svg"><img src="assets/ui/label-contact-light.svg" alt="Contact" width="200"></picture>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-contact-light.svg"><img src="assets/ui/label-contact-light.svg" alt="Contact" width="200"></picture><br>
 [arthur.offical.business@gmail.com](mailto:arthur.offical.business@gmail.com)
