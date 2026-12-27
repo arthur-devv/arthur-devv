@@ -4,7 +4,7 @@ Open-source creator and maintainer with commercial software development experien
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v3-light.svg"><img src="assets/ui/toolkit-v3-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v4-light.svg"><img src="assets/ui/toolkit-v4-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: JavaScript, Linux, Arch Linux, Git. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
 
 🌐&nbsp; **Production:** Using modern AI tools to build, maintain and improve useful open-source software<br>
 📚&nbsp; **Learning:** Personally implementing software to develop independent engineering ability<br>
