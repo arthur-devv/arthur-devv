@@ -12,7 +12,9 @@ Open-source creator and maintainer with commercial software development experien
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture><br>
 Projects I program personally to develop my problem-solving and computer science fundamentals. AI is used for tutoring and feedback, not implementation.<br>
-**Status: Pending**
+**Status: In Progress**
+
+- **[Python Lab](https://github.com/arthur-devv/python-lab)** - Independently programmed Python projects exploring programming and computer science fundamentals.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-products-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-products-light.svg"><img src="assets/ui/label-products-light.svg" alt="Open-Source Products" width="240"></picture><br>
 Projects conceived, directed and maintained by me, with implementation generated entirely using AI coding tools.
