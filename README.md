@@ -26,18 +26,13 @@ AI-assisted software projects that I create, direct and maintain, with a focus o
 
 <br>
 
-Engineering Lab: uncomment once there are real projects to list, and give each entry its repository link.
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture>
 
 Personally implemented projects focused on developing my programming, problem-solving and computer science fundamentals. AI is used as a learning resource rather than an implementation tool.
 
-- **Python Lab** - Programming fundamentals and practical applications.
-- **Rust Lab** - Systems programming, memory safety and performance.
+**Status: Pending**
 
 <br>
-
--->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-contact-light.svg"><img src="assets/ui/label-contact-light.svg" alt="Contact" width="200"></picture>
 
