@@ -2,7 +2,7 @@
 
 Open-source creator and maintainer with commercial software development experience. I build modern software across desktop and web, with a passion for Linux and artificial intelligence, and I'm committed to developing my programming and computer science skills.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v6-light.svg"><img src="assets/ui/toolkit-v6-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: Linux, Arch Linux, Git. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v7-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v7-light.svg"><img src="assets/ui/toolkit-v7-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: Linux, Arch Linux. Currently learning: Python, Git" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture><br>
 🌐&nbsp; **Production:** Using modern AI tools to build, maintain and improve useful open-source software<br>
 📚&nbsp; **Learning:** Personally implementing software to develop independent engineering ability<br>
 💻&nbsp; Building software and games<br>
@@ -11,8 +11,7 @@ Open-source creator and maintainer with commercial software development experien
 🔐&nbsp; Interested in cyber security<br clear="left">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture><br>
-Projects I program personally to develop my problem-solving and computer science fundamentals. AI is used for tutoring and feedback, not implementation.<br>
-**Status: In Progress**
+Projects I program personally to develop my problem-solving and computer science fundamentals. AI is used for tutoring and feedback, not implementation.
 
 - **[Python Lab](https://github.com/arthur-devv/python-lab)** - Independently programmed Python projects exploring programming and computer science fundamentals.
 
