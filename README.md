@@ -4,7 +4,7 @@ Open-source creator and maintainer with commercial software development experien
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-split-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-split-light.svg"><img src="assets/ui/toolkit-split-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-assisted development: JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/toolkit-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/toolkit-v3-light.svg"><img src="assets/ui/toolkit-v3-light.svg" alt="Toolkit. Technologies I've worked with, including through AI-generated projects: JavaScript, C++, Bash, HTML, CSS, Qt, Node.js, Electron, Ollama, Arch Linux, Hyprland, Git, CMake. Currently learning: Python" align="left" width="345"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-about-light.svg"><img src="assets/ui/label-about-light.svg" alt="About me" width="200"></picture>
 
 🌐&nbsp; **Production:** Using modern AI tools to build, maintain and improve useful open-source software<br>
 📚&nbsp; **Learning:** Personally implementing software to develop independent engineering ability<br>
@@ -15,22 +15,22 @@ Open-source creator and maintainer with commercial software development experien
 
 <br clear="left">
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture>
+
+Projects I program personally to develop my problem-solving and computer science fundamentals. AI is used for tutoring and feedback, not implementation.
+
+**Status: Pending**
+
+<br>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-products-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-products-light.svg"><img src="assets/ui/label-products-light.svg" alt="Open-Source Products" width="240"></picture>
 
-AI-assisted software projects that I create, direct and maintain, with a focus on quality, usability and continuous improvement.
+Projects conceived, directed and maintained by me, with implementation generated entirely using AI coding tools.
 
 - **[Nova](https://github.com/arthur-devv/nova)** - A desktop environment for Hyprland. [Download Nova](https://github.com/arthur-devv/nova/releases/latest)
 - **[Retro](https://github.com/arthur-devv/retro)** - A controller-friendly game library and emulator frontend for Linux. [Download Retro](https://github.com/arthur-devv/retro/releases/latest)
 - **[Orbit](https://github.com/arthur-devv/orbit)** - A local-first productivity and life management platform for Linux. [Download Orbit](https://github.com/arthur-devv/orbit/releases/latest)
 - **[WebDeck](https://github.com/arthur-devv/webdeck)** - A Steam-inspired web app for organising your favourite websites. [Open WebDeck](https://arthur-devv.github.io/webdeck/)
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture>
-
-Personally implemented projects focused on developing my programming, problem-solving and computer science fundamentals. AI is used as a learning resource rather than an implementation tool.
-
-**Status: Pending**
 
 <br>
 
