@@ -26,7 +26,7 @@ AI-assisted software projects that I create, direct and maintain, with a focus o
 
 <br>
 
-<!-- Engineering Lab: uncomment once there are real projects to list, and give each entry its repository link.
+Engineering Lab: uncomment once there are real projects to list, and give each entry its repository link.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-lab-light.svg"><img src="assets/ui/label-lab-light.svg" alt="Engineering Lab" width="200"></picture>
 
