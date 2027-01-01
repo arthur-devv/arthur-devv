@@ -18,7 +18,6 @@ Projects I program personally to develop my problem-solving and computer science
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/label-products-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/label-products-light.svg"><img src="assets/ui/label-products-light.svg" alt="Open-Source Products" width="240"></picture><br>
 Projects conceived, directed and maintained by me, with implementation generated entirely using AI coding tools.
 
-- **[Nova](https://github.com/arthur-devv/nova)** - A desktop environment for Hyprland. [Download Nova](https://github.com/arthur-devv/nova/releases/latest)
 - **[Rift](https://github.com/arthur-devv/rift)** - A controller-friendly game library for Linux that also finds native PC versions of your games. [Download Rift (beta)](https://github.com/arthur-devv/rift/releases/tag/rift-v0.1.1)
 - **[Orbit](https://github.com/arthur-devv/orbit)** - A local-first productivity and life management platform for Linux. [Download Orbit](https://github.com/arthur-devv/orbit/releases/latest)
 - **[WebDeck](https://github.com/arthur-devv/webdeck)** - A Steam-inspired web app for organising your favourite websites. [Open WebDeck](https://arthur-devv.github.io/webdeck/)
